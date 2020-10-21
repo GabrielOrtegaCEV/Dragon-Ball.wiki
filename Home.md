@@ -37,7 +37,7 @@ A continuación encontraras una lista de transformaciones ordenadas de las menos
 
 * Super Saiyan 2
 
-[![](https://github.com/GabrielOrtegaCEV/Dragon-Ball/blob/main/GOKU%20s2/goku%20super%20saiyan%202.png)
+[![](https://github.com/GabrielOrtegaCEV/Dragon-Ball/blob/main/Wikisource/GOKU%20s2/goku%20super%20saiyan%202.png)
 ](https://github.com/GabrielOrtegaCEV/Dragon-Ball/wiki/Super-Saiyan-2)
 
 
@@ -46,7 +46,7 @@ A continuación encontraras una lista de transformaciones ordenadas de las menos
 
 * Super Saiyan 3
 
-[![](https://github.com/GabrielOrtegaCEV/Dragon-Ball/blob/main/GOKU%20s3/goku%20super%20saiyan%203.png)](https://github.com/GabrielOrtegaCEV/Dragon-Ball/wiki/Super-Saiyan-3)
+[![](https://github.com/GabrielOrtegaCEV/Dragon-Ball/blob/main/Wikisource/GOKU%20s3/goku%20super%20saiyan%203.png)](https://github.com/GabrielOrtegaCEV/Dragon-Ball/wiki/Super-Saiyan-3)
 
 
 
