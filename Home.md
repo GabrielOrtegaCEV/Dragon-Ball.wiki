@@ -17,7 +17,7 @@ En esta pagina veremos una de las características mas famosas de los personajes
 
  ### Goku
 
-![](https://github.com/GabrielOrtegaCEV/Dragon-Ball/blob/main/GOKU/goku.png)
+![](https://github.com/GabrielOrtegaCEV/Dragon-Ball/blob/main/Wikisource/GOKU/goku.png)
 
 Es el protagonista de la serie, posee un gran poder que aumenta muchísimo cuando se transforma. En esta foto esta en su estado base, es decir, que no tiene ninguna transformación o multiplicador de poder activo.
 
