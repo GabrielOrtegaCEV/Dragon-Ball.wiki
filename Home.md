@@ -1,4 +1,4 @@
-![](https://github.com/GabrielOrtegaCEV/Dragon-Ball/blob/main/Titulo/DBZ%20LOGO.png)
+![](https://github.com/GabrielOrtegaCEV/Dragon-Ball/blob/main/Wikisource/Titulo/DBZ%20LOGO.png)
 
 
 
